@@ -1,0 +1,16 @@
+/* assets/css/style.css */
+body {
+    background: #f8f9fa;
+  }
+  
+  .carousel-item img {
+    height: 500px;
+    object-fit: cover;
+  }
+  
+  .navbar-brand {
+    font-weight: bold;
+  }
+  
+  /* Additional custom styles can be added here */
+  
